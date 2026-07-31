@@ -1,0 +1,72 @@
+.appshell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.appshell-content {
+  flex: 1;
+  max-width: 780px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 24px 32px;
+}
+
+.appshell-hero {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.appshell-title {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  color: #202123;
+  margin-bottom: 8px;
+}
+
+.appshell-subtitle {
+  font-size: 16px;
+  color: #6b6b6f;
+  font-weight: 400;
+}
+
+.appshell-show-all-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.appshell-show-all {
+  padding: 10px 24px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: transparent;
+  color: #555;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 160ms ease;
+  min-height: 44px;
+}
+
+.appshell-show-all:hover {
+  background: #f7f7f8;
+  border-color: #d0d0d0;
+  color: #202123;
+}
+
+.appshell-show-all:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .appshell-content {
+    padding: 40px 16px 24px;
+  }
+
+  .appshell-title {
+    font-size: 26px;
+  }
+}

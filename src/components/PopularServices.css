@@ -1,0 +1,84 @@
+.ps {
+  margin-top: 32px;
+}
+
+.ps-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #202123;
+  margin-bottom: 16px;
+}
+
+.ps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.ps-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 12px;
+  border: 1px solid #f0f0f0;
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: center;
+  transition: background 160ms ease, border-color 160ms ease;
+  min-height: 44px;
+}
+
+.ps-card:hover {
+  background: #f7f7f8;
+  border-color: #e5e5e5;
+}
+
+.ps-card:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 2px;
+}
+
+.ps-card--group {
+  position: relative;
+  border-style: dashed;
+  border-color: #e0e0e0;
+}
+
+.ps-card--group:hover {
+  border-color: #f97316;
+  border-style: solid;
+}
+
+.ps-group-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #ccc;
+}
+
+.ps-info strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: #202123;
+  display: block;
+}
+
+.ps-info span {
+  font-size: 12px;
+  color: #6b6b6f;
+}
+
+@media (max-width: 900px) {
+  .ps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .ps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

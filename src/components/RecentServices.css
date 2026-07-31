@@ -1,0 +1,50 @@
+.rs {
+  margin-top: 24px;
+}
+
+.rs-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b6b6f;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rs-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rs-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  background: #fafafa;
+  color: #555;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 160ms ease;
+  min-height: 40px;
+}
+
+.rs-chip:hover {
+  border-color: #f97316;
+  color: #f97316;
+  background: #fff;
+}
+
+.rs-chip:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 2px;
+}
+
+.rs-chip span {
+  font-weight: 500;
+}

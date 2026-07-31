@@ -1,0 +1,54 @@
+.si {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+  transition: background 160ms ease;
+  min-height: 44px;
+}
+
+.si:hover {
+  background: #f5f5f5;
+}
+
+.si:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 2px;
+}
+
+.si-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.si-info strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: #202123;
+}
+
+.si-info span {
+  font-size: 13px;
+  color: #6b6b6f;
+}
+
+.si-chevron {
+  color: #c0c0c0;
+  flex-shrink: 0;
+  transition: color 160ms ease;
+}
+
+.si:hover .si-chevron {
+  color: #888;
+}
